@@ -16,8 +16,8 @@ remain free, and fixes them with the known integrals.
 Python 3.10 or later. The dependencies are python-flint, mpmath, sympy, numpy and scipy.
 
 ```bash
-git clone https://github.com/jmhenn/UNICA-core.git
-cd UNICA-core
+git clone https://github.com/jmhenn/UNICA-release.git
+cd UNICA-release
 python3 -m venv .venv
 .venv/bin/python -m pip install -e ".[test]"
 .venv/bin/python -m pytest -q

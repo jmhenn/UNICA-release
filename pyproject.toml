@@ -30,7 +30,7 @@ dependencies = ["python-flint>=0.6", "mpmath", "sympy", "numpy", "scipy"]
 test = ["pytest"]
 
 [project.urls]
-Repository = "https://github.com/jmhenn/UNICA-core"
+Repository = "https://github.com/jmhenn/UNICA-release"
 
 [project.scripts]
 unica = "unica.__main__:main"
