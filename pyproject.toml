@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "unica"
+version = "0.3.1"
+description = "Boundary constants of differential equations for Feynman integrals from analyticity and exponent conditions"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+authors = [{name = "Johannes Henn"}]
+keywords = ["Feynman integrals", "differential equations", "boundary conditions", "high-precision numerics"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "Operating System :: MacOS",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Mathematics",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = ["python-flint>=0.6", "mpmath", "sympy", "numpy", "scipy"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Repository = "https://github.com/jmhenn/UNICA-core"
+
+[project.scripts]
+unica = "unica.__main__:main"
+
+[tool.setuptools]
+packages = ["unica"]
+package-data = {unica = ["*.c", "*.h"]}
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

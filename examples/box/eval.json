@@ -1,0 +1,29 @@
+{
+ "de": "de.json",
+ "eps": "-1/1000",
+ "base": {
+  "s": "-1",
+  "t": "-2",
+  "m2": "1"
+ },
+ "values": "result.json",
+ "prescription": {
+  "s": 1,
+  "t": 1
+ },
+ "targets": [
+  {
+   "name": "euclidean",
+   "point": {
+    "s": "-3",
+    "t": "-1/2"
+   }
+  },
+  {
+   "name": "above threshold",
+   "point": {
+    "s": "5"
+   }
+  }
+ ]
+}

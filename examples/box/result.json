@@ -1,0 +1,739 @@
+{
+ "schema": "unica-result/1",
+ "unica_version": "0.3.1",
+ "status": "verified",
+ "status_reasons": [],
+ "warnings": [
+  "L3:t=1: the exponent condition excluded the fractional powers (a=0,f=1/2)x2[log1]; if a master is normalised with a root that vanishes or diverges here, declare it (key 'normalisation')"
+ ],
+ "eps": "-1/1000",
+ "base": {
+  "s": "-1",
+  "t": "-2",
+  "m2": "1"
+ },
+ "params": {},
+ "dps": 30,
+ "rho": "1/3",
+ "classes": {
+  "amax": 8,
+  "dmax": 4,
+  "adenom": 2,
+  "pmax": 6
+ },
+ "min_digits": 7.5,
+ "N": 6,
+ "masters": [
+  "T",
+  "Bs",
+  "Bt",
+  "Cs",
+  "Ct",
+  "D"
+ ],
+ "sha256": {
+  "conditions": "779ae8b6507dded50adbdd4908fa54551dcd95d24d3307244f43a65eb8132864",
+  "systems": {
+   "L1": "f2b3db8ab2ca2a3ddcd8e7a68558853b9341cb125e58fb68a60680c832e4857e",
+   "L2": "f2b3db8ab2ca2a3ddcd8e7a68558853b9341cb125e58fb68a60680c832e4857e",
+   "L3": "f2b3db8ab2ca2a3ddcd8e7a68558853b9341cb125e58fb68a60680c832e4857e"
+  },
+  "lines": {
+   "L1": "d640ee25dbd5af95ebfba86124561e056700f3a1aba60eb044b83984b0ef9935",
+   "L2": "12925bb0a91025b9c555c2147df6110ee8ed58a8f82f58937cca7caf97264360",
+   "L3": "fc0585f7b6652af30efafb824d8f52d22028cdbb6b2df46eb5f020d91a6c47fe"
+  }
+ },
+ "points": [
+  {
+   "index": 0,
+   "line": "L1",
+   "t": "-2",
+   "classes": [
+    {
+     "a": 0,
+     "f": "0",
+     "mult": 4,
+     "logs": 0
+    },
+    {
+     "a": 0,
+     "f": "1/2",
+     "mult": 2,
+     "logs": 1
+    }
+   ],
+   "conditions": {
+    "analyticity": 3
+   },
+   "poles": {
+    "analyticity": {
+     "order": 1,
+     "sv_log10": []
+    }
+   },
+   "path": {
+    "side": 1,
+    "side_reason": "not stated",
+    "target": [
+     -2.0,
+     0.0
+    ],
+    "adjacent": true,
+    "passed": [],
+    "windings": [],
+    "half_plane": 0,
+    "radius": 0.6666666666666666,
+    "explicit": false,
+    "vertices": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      -1.3333333333333335,
+      0.0
+     ]
+    ],
+    "loop": {
+     "corners": 8,
+     "sense": "counterclockwise"
+    }
+   },
+   "errors": {
+    "transport": "1.1e-40",
+    "local series": "3.7e-52"
+   },
+   "trace_error": "0",
+   "seconds": 39.08,
+   "transport": "local series (107 orders), then full matrix (less work than rows)",
+   "exact": 3,
+   "matrix_pole_order": 1,
+   "regular": true
+  },
+  {
+   "index": 1,
+   "line": "L1",
+   "t": "1/2",
+   "classes": [
+    {
+     "a": 0,
+     "f": "0",
+     "mult": 4,
+     "logs": 0
+    },
+    {
+     "a": 0,
+     "f": "1/2",
+     "mult": 2,
+     "logs": 1
+    }
+   ],
+   "conditions": {
+    "analyticity": 3
+   },
+   "poles": {
+    "analyticity": {
+     "order": 1,
+     "sv_log10": []
+    }
+   },
+   "path": {
+    "side": 1,
+    "side_reason": "not stated",
+    "target": [
+     0.5,
+     0.0
+    ],
+    "adjacent": true,
+    "passed": [],
+    "windings": [],
+    "half_plane": 0,
+    "radius": 0.16666666666666666,
+    "explicit": false,
+    "vertices": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.33333333333333337,
+      0.0
+     ]
+    ],
+    "loop": {
+     "corners": 8,
+     "sense": "counterclockwise"
+    }
+   },
+   "errors": {
+    "transport": "1.2e-41",
+    "local series": "3.7e-52"
+   },
+   "trace_error": "0",
+   "seconds": 0.01,
+   "transport": "local series (107 orders), then full matrix (less work than rows)",
+   "exact": 3,
+   "matrix_pole_order": 1,
+   "regular": true
+  },
+  {
+   "index": 2,
+   "line": "L2",
+   "t": "1/2",
+   "classes": [
+    {
+     "a": 0,
+     "f": "0",
+     "mult": 4,
+     "logs": 0
+    },
+    {
+     "a": 0,
+     "f": "1/2",
+     "mult": 2,
+     "logs": 1
+    }
+   ],
+   "conditions": {
+    "analyticity": 3
+   },
+   "poles": {
+    "analyticity": {
+     "order": 1,
+     "sv_log10": []
+    }
+   },
+   "path": {
+    "side": 1,
+    "side_reason": "not stated",
+    "target": [
+     0.5,
+     0.0
+    ],
+    "adjacent": true,
+    "passed": [],
+    "windings": [],
+    "half_plane": 0,
+    "radius": 0.14132210869582743,
+    "explicit": false,
+    "vertices": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.3586778913041726,
+      0.0
+     ]
+    ],
+    "loop": {
+     "corners": 8,
+     "sense": "counterclockwise"
+    }
+   },
+   "errors": {
+    "transport": "8.4e-41",
+    "local series": "3.5e-52"
+   },
+   "trace_error": "0",
+   "seconds": 0.06,
+   "transport": "local series (107 orders), then full matrix (less work than rows)",
+   "exact": 3,
+   "matrix_pole_order": 1,
+   "regular": true
+  },
+  {
+   "index": 3,
+   "line": "L3",
+   "t": "1",
+   "classes": [
+    {
+     "a": 0,
+     "f": "0",
+     "mult": 4,
+     "logs": 0
+    },
+    {
+     "a": 0,
+     "f": "1/2",
+     "mult": 2,
+     "logs": 1
+    }
+   ],
+   "conditions": {
+    "exponent": 2
+   },
+   "poles": {},
+   "path": {
+    "side": 1,
+    "side_reason": "not stated",
+    "target": [
+     1.0,
+     0.0
+    ],
+    "adjacent": true,
+    "passed": [],
+    "windings": [],
+    "half_plane": 0,
+    "radius": 0.15629037528357506,
+    "explicit": false,
+    "vertices": [
+     [
+      0.0,
+      0.0
+     ],
+     [
+      0.843709624716425,
+      0.0
+     ]
+    ],
+    "loop": {
+     "corners": 8,
+     "sense": "counterclockwise"
+    }
+   },
+   "errors": {
+    "transport": "7.0e-41",
+    "local series": "3.4e-52"
+   },
+   "trace_error": "0",
+   "seconds": 0.02,
+   "transport": "local series (108 orders), then full matrix (less work than rows)",
+   "excluded_fractional": [
+    {
+     "a": 0,
+     "f": "1/2",
+     "mult": 2,
+     "logs": 1
+    }
+   ],
+   "notes": [
+    "the exponent condition excluded the fractional powers (a=0,f=1/2)x2[log1]; if a master is normalised with a root that vanishes or diverges here, declare it (key 'normalisation')"
+   ],
+   "exact": 2,
+   "matrix_pole_order": 1,
+   "regular": true
+  }
+ ],
+ "skipped_points": [],
+ "null_space": {
+  "N": 6,
+  "conditions": 11,
+  "null_dim": 1,
+  "gap_orders": 39.3,
+  "log10_sv_smallest": [
+   "-39.5",
+   "-0.1",
+   "-0.0",
+   "0.1"
+  ],
+  "real": true,
+  "reliable": true,
+  "flags": []
+ },
+ "inputs": [
+  "T"
+ ],
+ "input_residual": 0.0,
+ "input_conditioning": 1.0,
+ "base_point_test": {
+  "status": "Euclidean",
+  "vanishing": 0,
+  "point": {
+   "s": "-1",
+   "t": "-2",
+   "m2": "1"
+  }
+ },
+ "count": {
+  "N": 6,
+  "free": 1,
+  "sequence": [
+   {
+    "block": "L1:t=-2:analyticity",
+    "kind": "analyticity",
+    "conditions": 3,
+    "free_after": 3,
+    "gap_orders": 59.8
+   },
+   {
+    "block": "L1:t=1/2:analyticity",
+    "kind": "analyticity",
+    "conditions": 3,
+    "free_after": 1,
+    "gap_orders": 39.2
+   },
+   {
+    "block": "L2:t=1/2:analyticity",
+    "kind": "analyticity",
+    "conditions": 3,
+    "free_after": 1,
+    "gap_orders": 39.3
+   },
+   {
+    "block": "L3:t=1:exponent",
+    "kind": "exponent",
+    "conditions": 2,
+    "free_after": 1,
+    "gap_orders": 39.6
+   }
+  ],
+  "leave_one_out": [
+   {
+    "block": "L1:t=-2:analyticity",
+    "kind": "analyticity",
+    "free_without": 3,
+    "redundant": false
+   },
+   {
+    "block": "L1:t=1/2:analyticity",
+    "kind": "analyticity",
+    "free_without": 1,
+    "redundant": true
+   },
+   {
+    "block": "L2:t=1/2:analyticity",
+    "kind": "analyticity",
+    "free_without": 1,
+    "redundant": true
+   },
+   {
+    "block": "L3:t=1:exponent",
+    "kind": "exponent",
+    "free_without": 1,
+    "redundant": true
+   }
+  ]
+ },
+ "digits_per_master": [
+  30.0,
+  30.0,
+  30.0,
+  30.0,
+  30.0,
+  30.0
+ ],
+ "zero_masters": [],
+ "verify": {
+  "dps": 45,
+  "rho": "1/6",
+  "null_space": {
+   "N": 6,
+   "conditions": 11,
+   "null_dim": 1,
+   "gap_orders": 54.0,
+   "log10_sv_smallest": [
+    "-54.1",
+    "-0.1",
+    "-0.0",
+    "0.1"
+   ],
+   "real": true,
+   "reliable": true,
+   "flags": []
+  },
+  "ranks_agree": true,
+  "classes_agree": true,
+  "poles_agree": true,
+  "null_dim_agree": true,
+  "digits_min": 30.0,
+  "points": [
+   {
+    "index": 0,
+    "line": "L1",
+    "t": "-2",
+    "classes": [
+     {
+      "a": 0,
+      "f": "0",
+      "mult": 4,
+      "logs": 0
+     },
+     {
+      "a": 0,
+      "f": "1/2",
+      "mult": 2,
+      "logs": 1
+     }
+    ],
+    "conditions": {
+     "analyticity": 3
+    },
+    "poles": {
+     "analyticity": {
+      "order": 1,
+      "sv_log10": []
+     }
+    },
+    "path": {
+     "side": 1,
+     "side_reason": "not stated",
+     "target": [
+      -2.0,
+      0.0
+     ],
+     "adjacent": true,
+     "passed": [],
+     "windings": [],
+     "half_plane": 0,
+     "radius": 0.3333333333333333,
+     "explicit": false,
+     "vertices": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       -1.6666666666666667,
+       0.0
+      ]
+     ],
+     "loop": {
+      "corners": 8,
+      "sense": "counterclockwise"
+     }
+    },
+    "errors": {
+     "transport": "5.8e-56",
+     "local series": "3.2e-67"
+    },
+    "trace_error": "0",
+    "seconds": 0.02,
+    "transport": "local series (87 orders), then full matrix (less work than rows)",
+    "exact": 3,
+    "matrix_pole_order": 1,
+    "regular": true
+   },
+   {
+    "index": 1,
+    "line": "L1",
+    "t": "1/2",
+    "classes": [
+     {
+      "a": 0,
+      "f": "0",
+      "mult": 4,
+      "logs": 0
+     },
+     {
+      "a": 0,
+      "f": "1/2",
+      "mult": 2,
+      "logs": 1
+     }
+    ],
+    "conditions": {
+     "analyticity": 3
+    },
+    "poles": {
+     "analyticity": {
+      "order": 1,
+      "sv_log10": []
+     }
+    },
+    "path": {
+     "side": 1,
+     "side_reason": "not stated",
+     "target": [
+      0.5,
+      0.0
+     ],
+     "adjacent": true,
+     "passed": [],
+     "windings": [],
+     "half_plane": 0,
+     "radius": 0.08333333333333333,
+     "explicit": false,
+     "vertices": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.4166666666666667,
+       0.0
+      ]
+     ],
+     "loop": {
+      "corners": 8,
+      "sense": "counterclockwise"
+     }
+    },
+    "errors": {
+     "transport": "5.6e-56",
+     "local series": "3.1e-67"
+    },
+    "trace_error": "0",
+    "seconds": 0.01,
+    "transport": "local series (87 orders), then full matrix (less work than rows)",
+    "exact": 3,
+    "matrix_pole_order": 1,
+    "regular": true
+   },
+   {
+    "index": 2,
+    "line": "L2",
+    "t": "1/2",
+    "classes": [
+     {
+      "a": 0,
+      "f": "0",
+      "mult": 4,
+      "logs": 0
+     },
+     {
+      "a": 0,
+      "f": "1/2",
+      "mult": 2,
+      "logs": 1
+     }
+    ],
+    "conditions": {
+     "analyticity": 3
+    },
+    "poles": {
+     "analyticity": {
+      "order": 1,
+      "sv_log10": []
+     }
+    },
+    "path": {
+     "side": 1,
+     "side_reason": "not stated",
+     "target": [
+      0.5,
+      0.0
+     ],
+     "adjacent": true,
+     "passed": [],
+     "windings": [],
+     "half_plane": 0,
+     "radius": 0.07066105434791371,
+     "explicit": false,
+     "vertices": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.4293389456520863,
+       0.0
+      ]
+     ],
+     "loop": {
+      "corners": 8,
+      "sense": "counterclockwise"
+     }
+    },
+    "errors": {
+     "transport": "4.0e-56",
+     "local series": "3.0e-67"
+    },
+    "trace_error": "0",
+    "seconds": 0.02,
+    "transport": "local series (88 orders), then full matrix (less work than rows)",
+    "exact": 3,
+    "matrix_pole_order": 1,
+    "regular": true
+   },
+   {
+    "index": 3,
+    "line": "L3",
+    "t": "1",
+    "classes": [
+     {
+      "a": 0,
+      "f": "0",
+      "mult": 4,
+      "logs": 0
+     },
+     {
+      "a": 0,
+      "f": "1/2",
+      "mult": 2,
+      "logs": 1
+     }
+    ],
+    "conditions": {
+     "exponent": 2
+    },
+    "poles": {},
+    "path": {
+     "side": 1,
+     "side_reason": "not stated",
+     "target": [
+      1.0,
+      0.0
+     ],
+     "adjacent": true,
+     "passed": [],
+     "windings": [],
+     "half_plane": 0,
+     "radius": 0.07814518764178753,
+     "explicit": false,
+     "vertices": [
+      [
+       0.0,
+       0.0
+      ],
+      [
+       0.9218548123582124,
+       0.0
+      ]
+     ],
+     "loop": {
+      "corners": 8,
+      "sense": "counterclockwise"
+     }
+    },
+    "errors": {
+     "transport": "6.5e-56",
+     "local series": "3.0e-67"
+    },
+    "trace_error": "0",
+    "seconds": 0.03,
+    "transport": "local series (88 orders), then full matrix (less work than rows)",
+    "excluded_fractional": [
+     {
+      "a": 0,
+      "f": "1/2",
+      "mult": 2,
+      "logs": 1
+     }
+    ],
+    "notes": [
+     "the exponent condition excluded the fractional powers (a=0,f=1/2)x2[log1]; if a master is normalised with a root that vanishes or diverges here, declare it (key 'normalisation')"
+    ],
+    "exact": 2,
+    "matrix_pole_order": 1,
+    "regular": true
+   }
+  ]
+ },
+ "checks": {
+  "Bs": 45.0,
+  "Bt": 45.0,
+  "Cs": 32.4,
+  "Ct": 32.0,
+  "D": 31.9
+ },
+ "redundancy": {
+  "redundant_blocks": [
+   "L1:t=1/2:analyticity",
+   "L2:t=1/2:analyticity",
+   "L3:t=1:exponent"
+  ],
+  "extra_inputs": 0,
+  "checks": 5
+ },
+ "values": {
+  "T": "(999.578627002356291698399216106164582687037494 + 0.0j)",
+  "Bs": "(-1000.73035195461713280033916243185799806348873 + 0.0j)",
+  "Bt": "(-1000.85945249441789932881175340576021601514404 + 0.0j)",
+  "Cs": "(0.46343214366092339623713216218198180420762385 + 0.0j)",
+  "Ct": "(0.433904621974573914337052783697184935542961291 + 0.0j)",
+  "D": "(0.12762428526510935317538928457547825478568092 + 0.0j)"
+ },
+ "seconds": 39.4
+}

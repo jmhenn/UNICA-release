@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this program, please cite the paper below."
+title: "UNICA core"
+type: software
+version: 0.3.1
+license: MIT
+date-released: 2026-12-30
+authors:
+  - family-names: Henn
+    given-names: Johannes M.
+    affiliation: "Max-Planck-Institut für Physik, Garching, Germany"
+repository-code: "https://github.com/jmhenn/UNICA-core"
+preferred-citation:
+  type: unpublished
+  title: "UNICA: Bootstrapping Feynman Integrals from Differential Equations"
+  authors:
+    - family-names: Henn
+      given-names: Johannes M.
+  year: 2026
